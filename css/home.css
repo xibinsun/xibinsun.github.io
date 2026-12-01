@@ -118,9 +118,6 @@
   margin: 24px 0;
 }
 
-.home-research .pub-citation {
-  text-wrap: pretty;
-}
 
 .home-bio p {
   color: var(--text);

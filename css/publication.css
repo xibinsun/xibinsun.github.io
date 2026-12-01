@@ -1,37 +1,50 @@
-/* Compact publication list */
+/* Publication entries, styled to match the CV cards */
 .pub-section {
   margin-bottom: 0;
 }
 
-.pub-item {
-  margin: 0;
-}
-
 .pub-item + .pub-item {
   border-top: 1px solid var(--border);
-  margin-top: 18px;
-  padding-top: 18px;
+  margin-top: 16px;
+  padding-top: 16px;
 }
 
 .pub-citation {
   color: var(--text);
-  font-size: 0.97rem;
-  line-height: 1.85;
+  font-size: 0.96rem;
+  line-height: 1.8;
   margin: 0;
+  text-wrap: pretty;
 }
 
-.pub-citation em {
-  font-style: italic;
+.pub-authors {
+  color: var(--text-light);
 }
 
-.pub-citation a {
-  color: var(--accent);
-  margin-left: 0.25em;
+.pub-title {
+  font-weight: 600;
+}
+
+.pub-journal {
+  color: var(--text-light);
+}
+
+.pub-language-note {
+  color: var(--text-muted);
+  font-size: 0.84rem;
   white-space: nowrap;
 }
 
-.pub-citation a:hover,
-.pub-citation a:focus-visible {
+.pub-link {
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-left: 0.35em;
+  white-space: nowrap;
+}
+
+.pub-link:hover,
+.pub-link:focus-visible {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
