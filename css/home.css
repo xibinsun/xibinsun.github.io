@@ -259,6 +259,29 @@
   font-size: 0.88rem;
 }
 
+.proj-table--en {
+  table-layout: fixed;
+}
+
+.proj-table--en th:nth-child(1),
+.proj-table--en td:nth-child(1) {
+  width: 30%;
+}
+
+.proj-table--en th:nth-child(2),
+.proj-table--en td:nth-child(2) {
+  width: 48%;
+}
+
+.proj-table--en th:nth-child(3),
+.proj-table--en td:nth-child(3) {
+  width: 22%;
+}
+
+.proj-table--en .proj-type {
+  white-space: normal;
+}
+
 .proj-table th {
   font-size: 0.72rem;
   font-weight: 700;
